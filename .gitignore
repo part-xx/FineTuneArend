@@ -1,0 +1,13 @@
+# Model weights
+FineTuneLLM/adapters/
+FineTuneLLM/adapters_32B/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Virtual environment
+.venv/
